@@ -17,12 +17,12 @@ public class ThrowsExample {
             throw new InterruptedException("a is 40 and it is checked exception");
         }
     }
-
     public static void main(String[] args) {
         try{
             ThrowsExample.demo();
         } catch (Exception e){
             System.out.println("exception occurs : "+e.getMessage()+"----"+e.getClass());
         }
+        //add dummy lines
     }
 }
